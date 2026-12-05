@@ -13,6 +13,17 @@ footer{
   color: black;
   background: #0d75f1;
 }
+.container{
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+aside{
+  float: right;
+  background: #0d75f1;
+  color: black;
+  width: 30%;
+}
 aside{
   background: #0d75f1;
   color: black;
